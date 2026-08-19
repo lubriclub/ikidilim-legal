@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="İki Dilim mobil uygulaması gizlilik politikası">
+  <title>Gizlilik Politikası | İki Dilim</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#f7f8fc; --card:#fff; --text:#172033; --muted:#5e687a; --accent:#3d5afe; --line:#dfe3eb; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0f1724; --card:#172133; --text:#eef2ff; --muted:#b5bfd1; --accent:#8ea2ff; --line:#344057; } }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { width:min(880px,calc(100% - 32px)); margin:40px auto; padding:clamp(24px,5vw,56px); background:var(--card); border:1px solid var(--line); border-radius:20px; box-shadow:0 12px 36px rgba(0,0,0,.08); }
+    h1 { margin:0 0 8px; font-size:clamp(2rem,5vw,3rem); line-height:1.15; }
+    h2 { margin:36px 0 10px; font-size:1.35rem; line-height:1.3; }
+    p,li { max-width:75ch; }
+    .meta { color:var(--muted); margin:0 0 28px; }
+    .notice { padding:16px 18px; border-left:4px solid var(--accent); background:color-mix(in srgb,var(--accent) 10%,transparent); border-radius:8px; }
+    a { color:var(--accent); }
+    table { width:100%; border-collapse:collapse; margin:16px 0; font-size:.95rem; }
+    th,td { padding:12px; text-align:left; vertical-align:top; border:1px solid var(--line); }
+    th { background:color-mix(in srgb,var(--accent) 8%,transparent); }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); }
+    @media (max-width:640px) { main { margin:0; width:100%; min-height:100vh; border:0; border-radius:0; } table,thead,tbody,tr,th,td { display:block; } th { border-bottom:0; } td { margin-bottom:10px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Gizlilik Politikası</h1>
+    <p class="meta"><strong>Uygulama:</strong> İki Dilim &nbsp;•&nbsp; <strong>Yayıncı ve veri sorumlusu:</strong> Melih Karacan &nbsp;•&nbsp; <strong>Son güncelleme:</strong> 19 Ağustos 2026</p>
+    <p class="notice">Bu politika, İki Dilim mobil uygulamasını kullanırken hangi verilerin işlendiğini, bu verilerin hangi amaçlarla kullanıldığını ve tercihlerinizi nasıl yönetebileceğinizi açıklar.</p>
+  </header>
+
+  <h2>1. Kapsam ve temel yaklaşım</h2>
+  <p>İki Dilim, YDS/YÖKDİL hazırlığı için kelime, gramer, bağlaç, okuma ve test içerikleri sunan bir eğitim uygulamasıdır. Uygulama e-posta ve parola ile bir kullanıcı hesabı oluşturmanızı istemez. Veri işleme, hizmetin sunulması için gerekli olanla sınırlandırılmaya çalışılır.</p>
+
+  <h2>2. İşlenen bilgiler</h2>
+  <table>
+    <thead><tr><th>Bilgi grubu</th><th>Kapsam</th><th>Amaç ve konum</th></tr></thead>
+    <tbody>
+      <tr><td>Onboarding/profil bilgileri</td><td>Cihazda oluşturulan rastgele profil kimliği; isteğe bağlı ad, soyad, ülke ve şehir; zorunlu eğitim düzeyi ve YDS/YÖKDİL sınav tercihleri</td><td>Uygulama deneyimini başlatmak, kullanıcı kayıtlarını yönetmek ve içeriği geliştirmek amacıyla cihazda ve Supabase altyapısında işlenir.</td></tr>
+      <tr><td>Öğrenme ve uygulama verileri</td><td>Çalışılan içerikler, öğrenme ilerlemesi, test sonuçları, seri/rozet durumu, ayarlar, reklam gösterim sayaçları ve son eşitleme zamanları</td><td>Uygulamanın çalışması ve kişisel ilerlemenin gösterilmesi için yalnızca cihazda saklanır; İki Dilim sunucusuna gönderilmez.</td></tr>
+      <tr><td>İçerik hata bildirimleri</td><td>İçerik kimliği ve başlığı, kategori, kaynak, bağlam, cihaz/platform bilgisi ve kullanıcının yazması hâlinde açıklama notu</td><td>İçerik kalitesini düzeltmek amacıyla Supabase altyapısına gönderilir. Bildirim, profil kimliği, ad veya iletişim bilgisi içermez.</td></tr>
+      <tr><td>Abonelik bilgileri</td><td>Rastgele uygulama kullanıcı kimliği, ürün/abonelik durumu, geçerlilik ve yenileme bilgisi</td><td>Premium erişimi doğrulamak ve satın alımları geri yüklemek amacıyla RevenueCat ile Google Play veya Apple App Store tarafından işlenir.</td></tr>
+      <tr><td>Reklam verileri</td><td>Reklam/cihaz tanımlayıcıları, yaklaşık ağ bilgileri, reklam etkileşimleri ve onay tercihleri gibi reklam SDK'sının işleyebileceği veriler</td><td>Ücretsiz kullanıcılara reklam sunmak, reklam performansını ve kötüye kullanımı ölçmek amacıyla Google AdMob tarafından işlenebilir. Premium kullanıcılar için reklam SDK'sı başlatılmaz.</td></tr>
+      <tr><td>Silme talebi bilgileri</td><td>Rastgele profil kimliği ve talep referans kodu</td><td>Sunucudaki profil kaydının silinmesi talebini doğrulamak ve sonuçlandırmak amacıyla Supabase altyapısında işlenir.</td></tr>
+    </tbody>
+  </table>
+  <p>Uygulama yeni kullanıcılardan e-posta adresi, telefon numarası, kesin konum, ödeme kartı bilgisi veya parola istemez. Ülke ve şehir bilgisi kullanıcı tarafından elle girilir; GPS veya benzeri bir yöntemle konum alınmaz.</p>
+
+  <h2>3. İşleme amaçları ve dayanaklar</h2>
+  <p>Bilgiler; uygulamanın temel işlevlerini sağlamak, kullanıcının tercih ettiği sınav içeriğini sunmak, abonelik haklarını doğrulamak, içerik hatalarını gidermek, reklamları onaya ve bölgesel gerekliliklere uygun biçimde göstermek, güvenliği sağlamak ve hukuki yükümlülükleri yerine getirmek amacıyla işlenir. İşleme faaliyetine göre sözleşmenin kurulması veya ifası, hukuki yükümlülük, meşru menfaat ve gerekli olduğu durumlarda açık rıza/onay dayanaklarına başvurulur.</p>
+
+  <h2>4. Hizmet sağlayıcıları ve yurt dışına aktarım</h2>
+  <p>Uygulamanın çalışması için aşağıdaki hizmetlerden yararlanılır. Bu şirketler, verileri kendi altyapılarında ve Türkiye dışında bulunan sistemlerde işleyebilir:</p>
+  <ul>
+    <li><strong>Supabase:</strong> profil kayıtları, hata bildirimleri, silme talepleri ve uzaktan içerik altyapısı. <a href="https://supabase.com/privacy" rel="noopener noreferrer">Supabase gizlilik bilgileri</a></li>
+    <li><strong>Google AdMob ve Google Play:</strong> reklam gösterimi, izin/onay yönetimi, uygulama dağıtımı ve Android satın alımları. <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Gizlilik Politikası</a></li>
+    <li><strong>RevenueCat:</strong> abonelik durumunun doğrulanması ve satın alımların geri yüklenmesi. <a href="https://www.revenuecat.com/privacy" rel="noopener noreferrer">RevenueCat Gizlilik Politikası</a></li>
+    <li><strong>Apple App Store:</strong> iOS dağıtımı ve iOS satın alımları. <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple Gizlilik Politikası</a></li>
+  </ul>
+  <p>Ödeme kartı bilgileri İki Dilim tarafından alınmaz veya saklanmaz; ödeme işlemleri ilgili uygulama mağazası tarafından yürütülür.</p>
+
+  <h2>5. Reklam tercihleri</h2>
+  <p>Uygun bölgelerde Google User Messaging Platform üzerinden reklam onayı istenir. Verilen izinlere göre kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar sunulabilir. Gerekli olduğu bölgelerde reklam gizlilik tercihleri uygulamanın Ayarlar bölümünden yeniden açılabilir. Aboneliği aktif olan kullanıcılara reklam gösterilmez ve reklam SDK'sı başlatılmaz.</p>
+
+  <h2>6. Saklama süresi</h2>
+  <p>Cihazdaki öğrenme verileri kullanıcı tarafından silinene veya uygulama kaldırılana kadar cihazda kalır. Sunucuya aktarılan profil ve hata bildirimi kayıtları, yukarıdaki amaçlar için gerekli olduğu sürece veya geçerli mevzuatın gerektirdiği süre boyunca saklanır. Kullanıcının geçerli silme talebi sonuçlandırıldığında ilgili profil kayıtları silinir ya da yasal bir saklama zorunluluğu varsa erişimi kısıtlanır. Üçüncü taraf hizmetlerde tutulan veriler ilgili sağlayıcının saklama kurallarına tabidir.</p>
+
+  <h2>7. Verilerin silinmesi</h2>
+  <ul>
+    <li><strong>Cihazdaki veriler:</strong> Ayarlar bölümündeki “Cihazımdaki verileri sil” seçeneğiyle silinebilir. Uygulamanın kaldırılması da yerel verileri cihazdan kaldırır.</li>
+    <li><strong>Sunucudaki profil verileri:</strong> Ayarlar bölümündeki “Sunucudaki verilerimin silinmesini iste” seçeneğiyle bir silme talebi oluşturulabilir. Kullanıcıya talebi takip edebilmesi için bir referans kodu verilir.</li>
+    <li><strong>Abonelik:</strong> Abonelik iptali Google Play veya App Store hesap ayarlarından yapılır. Uygulamayı silmek aboneliği kendiliğinden iptal etmez.</li>
+  </ul>
+
+  <h2>8. Haklarınız</h2>
+  <p>Uygulanabilir mevzuat, özellikle 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında; kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, işleme amacını öğrenme, düzeltme veya silme isteme, ilgili aktarımları öğrenme ve kanuni şartları varsa işlemeye itiraz etme haklarına sahip olabilirsiniz. Talebin değerlendirilebilmesi için profil referans kodu gibi makul doğrulama bilgileri istenebilir; gereğinden fazla kimlik belgesi talep edilmez.</p>
+
+  <h2>9. Güvenlik</h2>
+  <p>Sunucu iletişiminde HTTPS/TLS kullanılır; sunucu erişimleri yetkilendirme kurallarıyla sınırlandırılır. Bununla birlikte hiçbir elektronik aktarım veya saklama yönteminin mutlak güvenlik sağlayamayacağı unutulmamalıdır.</p>
+
+  <h2>10. Çocukların gizliliği</h2>
+  <p>İki Dilim genel bir akademik sınav hazırlık uygulamasıdır ve 13 yaşın altındaki çocuklara yönelik değildir. Bu yaş grubundan bilerek kişisel veri toplanmaz. Böyle bir verinin işlendiğini düşünüyorsanız aşağıdaki iletişim kanalından bildirebilirsiniz.</p>
+
+  <h2>11. Politika değişiklikleri</h2>
+  <p>Uygulamanın özellikleri veya veri işleme faaliyetleri değiştiğinde bu politika güncellenebilir. Önemli değişiklikler uygun olduğunda uygulama içinde duyurulur ve sayfanın üstündeki “Son güncelleme” tarihi değiştirilir.</p>
+
+  <h2>12. İletişim</h2>
+  <p>Gizlilik, veri erişimi, düzeltme veya silme talepleri için:</p>
+  <p><strong>Melih Karacan — İki Dilim</strong><br>
+     E-posta: <a href="mailto:info@lubriclub.com">info@lubriclub.com</a></p>
+
+  <footer>© 2026 İki Dilim. Bu sayfa, uygulamanın 1.0.0 sürümünde doğrulanan teknik veri akışları esas alınarak hazırlanmıştır.</footer>
+</main>
+</body>
+</html>
